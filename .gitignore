@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment secrets (NEVER commit tokens)
+.env
+bot_settings.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

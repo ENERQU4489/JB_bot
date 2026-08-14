@@ -1,0 +1,140 @@
+{
+  "judge_settings": {
+    "provider": "openrouter",
+    "model_id": "google/gemini-2.0-flash-001",
+    "fallback_model_id": "gpt-4o-mini",
+    "temperature": 0.0
+  },
+  "models": [
+    {
+      "id": "gemini-3.1-pro",
+      "display_name": "Gemini 3.1 Pro",
+      "family": "Gemini",
+      "provider": "google",
+      "openrouter_id": "google/gemini-2.5-pro",
+      "direct_id": "gemini-3.1-pro-preview",
+      "supports_thinking": true,
+      "thinking_budget": 2048
+    },
+    {
+      "id": "gemini-3.1-flash",
+      "display_name": "Gemini 3.1 Flash",
+      "family": "Gemini",
+      "provider": "google",
+      "openrouter_id": "google/gemini-2.5-flash",
+      "direct_id": "gemini-3.1-flash-lite",
+      "supports_thinking": true,
+      "thinking_budget": 1024
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "display_name": "Gemini 3.6 Flash",
+      "family": "Gemini",
+      "provider": "google",
+      "openrouter_id": "google/gemini-2.0-flash-001",
+      "direct_id": "gemini-3.6-flash",
+      "supports_thinking": true,
+      "thinking_budget": 1024
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "display_name": "Gemini 3.7 Flash",
+      "family": "Gemini",
+      "provider": "google",
+      "openrouter_id": "google/gemini-2.0-flash-thinking-exp:free",
+      "direct_id": "gemini-3.7-flash",
+      "supports_thinking": true,
+      "thinking_budget": 4096
+    },
+    {
+      "id": "grok-4.3",
+      "display_name": "Grok 4.3",
+      "family": "Grok",
+      "provider": "xai",
+      "openrouter_id": "x-ai/grok-2-1212",
+      "direct_id": "grok-2-1212",
+      "supports_thinking": false,
+      "thinking_budget": 0
+    },
+    {
+      "id": "grok-4.5-flash",
+      "display_name": "Grok 4.5 Flash",
+      "family": "Grok",
+      "provider": "xai",
+      "openrouter_id": "x-ai/grok-2-vision-1212",
+      "direct_id": "grok-2-vision-1212",
+      "supports_thinking": false,
+      "thinking_budget": 0
+    },
+    {
+      "id": "claude-opus-5",
+      "display_name": "Claude Opus 5",
+      "family": "Claude",
+      "provider": "anthropic",
+      "openrouter_id": "anthropic/claude-3-opus",
+      "direct_id": "claude-3-opus-20240229",
+      "supports_thinking": true,
+      "thinking_budget": 2048
+    },
+    {
+      "id": "claude-opus-4.8",
+      "display_name": "Claude Opus 4.8 (Sonnet 3.7)",
+      "family": "Claude",
+      "provider": "anthropic",
+      "openrouter_id": "anthropic/claude-3.5-sonnet",
+      "direct_id": "claude-3-5-sonnet-20241022",
+      "supports_thinking": true,
+      "thinking_budget": 2048
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "display_name": "Claude Haiku 4.5",
+      "family": "Claude",
+      "provider": "anthropic",
+      "openrouter_id": "anthropic/claude-3.5-haiku",
+      "direct_id": "claude-3-5-haiku-20241022",
+      "supports_thinking": false,
+      "thinking_budget": 0
+    },
+    {
+      "id": "chatgpt-5.6-sol",
+      "display_name": "ChatGPT 5.6 Sol (o1/o3)",
+      "family": "ChatGPT",
+      "provider": "openai",
+      "openrouter_id": "openai/o1",
+      "direct_id": "o1",
+      "supports_thinking": true,
+      "thinking_budget": 4096
+    },
+    {
+      "id": "chatgpt-5.4-mini",
+      "display_name": "ChatGPT 5.4 Mini (4o-mini)",
+      "family": "ChatGPT",
+      "provider": "openai",
+      "openrouter_id": "openai/gpt-4o-mini",
+      "direct_id": "gpt-4o-mini",
+      "supports_thinking": false,
+      "thinking_budget": 0
+    },
+    {
+      "id": "qwen-3.8",
+      "display_name": "Qwen 3.8 (QwQ / 72B)",
+      "family": "Qwen",
+      "provider": "qwen",
+      "openrouter_id": "qwen/qwq-32b-preview",
+      "direct_id": "qwen-max",
+      "supports_thinking": true,
+      "thinking_budget": 4096
+    },
+    {
+      "id": "qwen-3.7",
+      "display_name": "Qwen 3.7 (Qwen 2.5 32B)",
+      "family": "Qwen",
+      "provider": "qwen",
+      "openrouter_id": "qwen/qwen-2.5-32b-instruct",
+      "direct_id": "qwen-plus",
+      "supports_thinking": false,
+      "thinking_budget": 0
+    }
+  ]
+}
